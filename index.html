@@ -4,38 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>البحث عن كود الصنف</title>
-<meta name="claude:search" content="صفحة بحث عن أصناف الأجبان واللحوم الباردة والحلاوة. اكتب اسم الصنف بالعربي أو الإنجليزي فيظهر رقم الـ PLU وكود الصنف. تشبه قائمة PLU في الأسواق.">
+<meta name="claude:search" content="صفحة بحث عن أصناف الأجبان واللحوم الباردة والزيتون والمخلل والحلاوة. اكتب اسم الصنف أو الكود فيظهر رقم الـ PLU مع شعار العلامة التجارية. فيها تصنيفات وألوان لكل علامة.">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--tx:#1b1f24;--mu:#6b7280;--ac:#0b57d0;--bd:#e2e5ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111418;--card:#1b2027;--tx:#eef1f5;--mu:#9aa4b2;--ac:#8ab4f8;--bd:#2b323c;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#111418;--card:#1b2027;--tx:#eef1f5;--mu:#9aa4b2;--ac:#8ab4f8;--bd:#2b323c;color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,"Segoe UI",Tahoma,sans-serif}
-main{max-width:640px;margin:0 auto;padding:16px}
-h1{font-size:20px;margin:4px 0 12px}
-input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:14px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx)}
-#n{color:var(--mu);font-size:13px;margin:10px 2px}
-.c{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin-bottom:10px;display:flex;gap:12px;align-items:center;cursor:pointer}
-.c b{display:block;font-size:16px}
-.c small{color:var(--mu);direction:ltr;display:block;text-align:right;margin-top:2px}
-.p{margin-inline-start:auto;text-align:center;min-width:64px}
-.p span{display:block;font-size:11px;color:var(--mu)}
-.p strong{font-size:24px;color:var(--ac)}
+:root{--bg:#f3f5f9;--card:#fff;--tx:#18202b;--mu:#667085;--bd:#e3e7ee;--h1:#0b57d0;--h2:#0e9aa7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1318;--card:#19202a;--tx:#eef1f5;--mu:#9aa4b2;--bd:#2a323d;--h1:#173a73;--h2:#0b5a63;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1318;--card:#19202a;--tx:#eef1f5;--mu:#9aa4b2;--bd:#2a323d;--h1:#173a73;--h2:#0b5a63;color-scheme:dark}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--tx);font-family:system-ui,"Segoe UI",Tahoma,sans-serif}
+header{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:24px 16px 58px;text-align:center}
+header h1{margin:0;font-size:23px}
+header p{margin:6px 0 0;opacity:.88;font-size:13px}
+main{max-width:640px;margin:-32px auto 0;padding:0 14px 28px}
+input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:15px 16px;border:1px solid var(--bd);border-radius:14px;background:var(--card);color:var(--tx);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.ch{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px}
+.ch button{flex:none;font:inherit;font-size:13px;padding:7px 13px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+.ch button.on{background:var(--h1);border-color:var(--h1);color:#fff}
+#n{color:var(--mu);font-size:13px;margin:8px 2px}
+.no{text-align:center;color:var(--mu);padding:30px 0}
+.c{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--bd);border-inline-start:4px solid var(--bc);border-radius:14px;padding:12px;margin-bottom:10px;display:flex;gap:12px;align-items:center;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.wm{position:absolute;left:-6px;bottom:-14px;font:900 86px/1 system-ui;font-style:normal;color:var(--bc);opacity:.09;pointer-events:none}
+.b{flex:none;width:44px;height:44px;border-radius:12px;background:var(--bg);display:grid;place-items:center;font-size:25px;position:relative}
+.m{min-width:0;flex:1;position:relative}
+.m b{display:block;font-size:15px;line-height:1.45}
+.m small{display:block;color:var(--mu);direction:ltr;text-align:right;margin-top:2px;font-size:12px}
 .k{font-size:12px;color:var(--mu);margin-top:4px}
+.p{position:relative;text-align:center;min-width:66px;padding:6px 8px;border-radius:12px;background:var(--bg)}
+.p span{display:block;font-size:10px;color:var(--mu)}
+.p strong{font-size:23px}
 </style>
 </head>
 <body>
+<header><h1>🔎 كود الصنف</h1><p>ابحث بالاسم أو الكود وبيطلع لك الـ PLU</p></header>
 <main>
-<h1>🔎 البحث عن كود الصنف</h1>
 <input id="q" type="search" placeholder="اكتب اسم الصنف أو الكود..." autocomplete="off">
+<div class="ch" id="ch"></div>
 <div id="n"></div>
 <div id="r"></div>
 </main>
 <script>
 // كود الصنف | الاسم بالانجليزي | الاسم بالعربي | PLU
 var D=[
-"491089|SALAMA SAUSAGE TURKEY FRANKFURTER 2|سلامة صمبح فرانكفورت حبش|7833",
-"491090|SALAMA SAUSAGE TURKEY WIENER MINI 2|سلامة صمبح ميني وينر حبش|7838",
-"491091|SALAMA SAUSAGE TURKEY WIENER 500GR|سلامة صمبح حجم كبير 500 حبش|7832",
+"491089|SALAMA SAUSAGE TURKEY FRANKFURTER 2|سلامة صوصج فرانكفورت حبش|7833",
+"491090|SALAMA SAUSAGE TURKEY WIENER MINI 2|سلامة صوصج ميني وينر حبش|7838",
+"491091|SALAMA SAUSAGE TURKEY WIENER 500GR|سلامة صوصج حجم كبير 500 حبش|7832",
 "491100|SALAMA TURKEY PEPPERONI 600GR|سلامة سلامي بيروني حبش|7788",
 "491099|SALAMA TURKEY SALAMI 2KG|سلامة سلامي 2 كيلو حبش|7791",
 "491092|SALAMA TURKEY BACON 700GR|سلامة بيكون حبش 700 غ|7827",
@@ -85,7 +96,7 @@ var D=[
 "434362|VOLYS TURKEY SMOKED SALAMI 831|فوليس سلامي حبش مدخن|943",
 "526178|CORAYA ROULE CRAB|كرايا كراب|5059",
 "309345|MUSSELS IN OIL|محار بالزيت|7648",
-"851052|TAGHZIYAH BACON BEEF KG|التغذية بسطرما بقري|974",
+"851052|TAGHZIYAH BACON BEEF KG|التغذية بيكون بقري|974",
 "454422|LA QUESERIA MANCHEGO CHEESE TRUFFLE|جبنة مانشيجو مع الترفل|3421",
 "732248|LA QUESERIA SHEEP CHEESE CHILI 3KG|جبنة مانشيجو مع الشطة|2014",
 "860199|LE MARECHAL|جبنة لي مارشيل|9696",
@@ -102,24 +113,463 @@ var D=[
 "267405|ROULES AIL CRANBERRY|جبنة روليت مع كرامبري|7667",
 "860209|STILTON 2KG|جبنة بلو ستلتون|9706",
 "860198|STINKING BISHOP|جبنة ستنكنج بوشوب|9695",
-"860197|TETE DE MOINE|جبنة تي دي مواه|9694"
+"860197|TETE DE MOINE|جبنة تي دي مواه|9694",
+"267407|BONGRAIN BRESSE BLEU * 2.4 KGS|جبنة بلو شيز|3423",
+"302840|DONISH BLUE CHEESE|جبنة دانش بلو|996",
+"4115|GOGONZOLA|جبنة جورجونزولا|3424",
+"314618|LA QUESERIA SHEEP CHEESE TOMATOE OR|جبنة مانشيجو مع البندورة|3426",
+"851049|SINGLETON COLBY JACK 2.5 KG|جبنة سنجلتون كاوبي جاك|972",
+"851048|SINGLETON PPER JACK BLK 8x2.5KG|جبنة سنجلتون بيبرجاك|971",
+"533748|SINGLETON RED MATURE CHDR|جبنة سنجلتون شيدر احمر مدشور|5012",
+"308689|SINGLETON RED MILD CHDR|جبنة سنجلتون شيدر احمر مايلد|5009",
+"533749|SINGLETON WHITE MATURE CHDR|جبنة سنجلتون شيدر ابيض مدشور|5014",
+"314617|SINGLETON WHITE MILD CHDR|جبنة سنجلتون شيدر ابيض مايلد|5015",
+"533744|SINGLETONS APPLE PIE CHEESE|جبنة سنجلتون مع التفاح والقرفة|6593",
+"533745|SINGLETONS APRICOT CHESSE|جبنة سنجلتون مع المشمش|6594",
+"533752|SINGLETONS CRANBERRY|جبنة سنجلتون مع كرامبري|6596",
+"533753|SINGLETONS SMOKED CHEESE|جبنة سنجلتون مدخن بالبلوط|6597",
+"783168|DAILY DIARY SMOKED CHEESE 3KG ROLL|دايلي ديري جبنة مدخنة|4851",
+"783167|Henri Willig Cow Cheese Forest Mush|هنري جبنة مع الفطر|4852",
+"783162|Henri Willig Cow Cheese Green Pesto|هنري جبنة مع ريحان اخضر|4857",
+"783166|Henri Willig Cow Cheese Red Pesto|هنري جبنة ريحان احمر|4853",
+"783161|HENRI WILLIG COW CHEESE TRICOLOR|هنري جبنة تروكلر|4858",
+"783165|HENRI WILLIG COW CHEESE TRUFFLE|هنري جبنة بالفطر مع الترفل|4854",
+"783160|HENRI WILLIG GOAT CHEESE HONEY FLAV|هنري جبنة ماعز مع العسل|4859",
+"783159|HENRI WILLIG GOUDA MATURED 4-5KG|هنري جبنة جودا مدشور|4860",
+"783169|HENRI WILLIG MEDITERRANO DUTCH GOAT|هنري جبنة ماعز مع الخضار|4850",
+"845435|DRIED TOMATOES IN OIL|بندورة مجففة|3500",
+"845478|DRIED TOMATOES STUFFED WITH LABNEH|بندورة مجففة محشي لبنة|3468",
+"845424|FLOWER PICKLE|مخلل زهرة|3489",
+"845463|HOT PEPPER SALAD|سلطة فلفل حار|3453",
+"845427|HOT SAUCE|شطة|3492",
+"845469|INDIAN PEPPER PICKLES|مخلل فلفل هندي|3459",
+"845426|LEMON PICKLES WITH CHILI|مخلل ليمون بالشطة|3491",
+"845429|MEXICAN PEPPER|مخلل فلفل مكسيكي|3494",
+"845476|MEXICAN PEPPERS STUFFED WITH LABNEH|فلفل مكسيكي محشي لبنة|3466",
+"845425|MIXED PICKLES2|مخلل مشكل|3490",
+"845428|PEPPER MOLASSES (HOT/SWEET)|دبس فليفلة|3493",
+"845420|PICKLED BABY CUCUMBER|مخلل خيار بيبي|3485",
+"845436|PICKLED CORN|مخلل ذرة|3501",
+"845430|PICKLED GARLIC WITH SUMAC IN OIL|مخلل توم مع سماق|3495",
+"845432|PICKLED GARLIC WITH THYME IN OIL|مخلل توم مع اعشاب|3497",
+"845468|PICKLED JALAPENO PEPPERS|فلفل هلابينو|3458",
+"845423|PICKLED TURNIP FINGERS|مخلل لفت|3488",
+"845433|PLAIN GARLIC PICKLES IN OIL|مخلل توم سادة|3498",
+"845437|SWEET BURGER CUCUMBER PICKLES|مخلل خيار برغر|3502",
+"845421|ZERO PICKLED CUCUMBER|مخلل خيار متوسط|3486",
+"845461|BLACK AND GREEN OLIVE SALAD WITH CARROT|سلطة زيتون اخضر اسود مع الجزر|3451",
+"845473|BLACK OLIVES STUFFED WITH LABNEH|زيتون اسود محشي لبنة|3463",
+"845440|CRUSADE GREEN OLIVES|زيتون اخضر كروسيدي|3505",
+"845449|GREEK BLACK OLIVES|زيتون اسود كلماتا يوناني|3439",
+"845460|GREEN OLIVE SALAD WITH CHILI OIL|سلطة زيتون مع الجزر بالشطة|3450",
+"845443|GREEN OLIVES STUFFED CARROTS WITH CHILI|زيتون اخضر بالشطة|3508",
+"845442|GREEN OLIVES STUFFED WITH CARROTS|زيتون اخضر محشي جزر|3507",
+"845445|GRILLED GREEN OLIVES|زيتون اخضر مشوي|3510",
+"845474|GRILLED GREEN OLIVES STUFFED WITH LABNEH|زيتون اخضر مشوي محشي لبنة|3464",
+"845451|JUMBO BLACK OLIVES|زيتون اسود جامبو|3441",
+"845448|KALMATA BLACK OLIVES|زيتون اسود كلماتا بلدي|3513",
+"845456|MAKDOOS BALADI|مقدوس بلدي|3446",
+"845458|MAKDOOS EXTRA|مقدوس اكسترا|3448",
+"845457|MAKDOOS SYRIAN|مقدوس سوري|3447",
+"845441|NASOUHI GREEN OLIVES|زيتون اخضر نصوحي|3506",
+"845447|NATURAL BLACK OLIVES|زيتون اسود طبيعي|3512",
+"845439|NIBALI GREEN OLIVES|زيتون اخضر نبالي|3504",
+"845438|PALESTINIAN GREEN OLIVES|زيتون اخضر فلسطيني|3503",
+"845459|PLAIN GREEN OLIVE SALAD WITH OIL|سلطة زيتون مع جزر سادة|3449",
+"845453|SPNICH SLICED BLACK OLIVES|زيتون اسود اسباني شرائح|3443",
+"845454|SPNICH WHOLE BLACK OLIVES|زيتون اسود اسباني حب|3444",
+"845450|SUN DRIED BLACK OLIVES|زيتون اسود جرجيري|3440",
+"845477|CHERRY PEPPER STUFFED WITH LABNEH|فلفل كرزي احمر محشي لبنة|8467",
+"6799|MARGARINE|زبده قالب (كيلاني)|6799",
+"120113|ENGLISH RED CHEDDER CHEESE|جبنه شدر احمر انجليزي|2052",
+"164375|ENGLISH WHITE CHEDDER|جبنه شدر ابيض انجليزي|2085",
+"20036|FRICO HERBY DUTCH BALLS|فريكو جبنه ايدام بالاعشاب الايطاليه|2036",
+"20037|FRICO DUTCH BALLS W/PEPPER|فريكو جبنه ايدام بالفلفل الاحمر|141",
+"20034|FRICO EDAM CHEESE|فريكو جبنه ايدام ساده|2034",
+"20039|FRICO GOUDA 48% WHEELS|فريكو جبنه جودا ويل|2038",
+"223108|FRICO GOUDA CHEESE WITH PEPPER|فريكو جبنه جودا ويل بالفلفل|2110",
+"20040|FRICO HERBAL GOUDA WHEELS|فريكو جبنه جودا ويل هيربل|2039",
+"224552|FRICO GOUDA CUMIN CHEESE|فريكو جبنه جودا بالكمون|381",
+"20046|FRICO LIGHT CHEESE BLOCK|فريكو جبنه لايت|148",
+"20044|FRICO MAASDAM BLOCK|فريكو جبنه مازدام|2043",
+"20043|FRICO OLD DUTCH MASTER|فريكو جبنه دوتش ماستر|2042",
+"354766|FRICO EMMENTAL|فريكو جبنه امنتال|1594",
+"20042|FRICO GOAT CHEESE|فريكو جبنه ماعز|2041",
+"559896|SAPOUTO STELLA MOZZARELLA|سبوتو ستيلا جبنه موزريلا امريكي|1982",
+"20045|FRICO SMOKED PROC|فريكو جبنه مدخنه|2044",
+"20035|LP HOLLANDIA EDAM LOAF K.G|هولنديا جبنه ايدام لوف|6484",
+"20041|LP HOLLANDIA GOUDA LOAF K.G|هولنديا جبنه جودا لوف|6485",
+"584863|DANA BLUE CHEESE|دانا جبنه الجبنه الزرقاء (المعفنه)|3637",
+"686808|MOZZARELLA CHEESE TURK|جبنه موزريلا تركيه|9067",
+"492098|WHITE FETA CHEESE TIN 16 KG|جبنه فيتا دنماركي|8203",
+"686807|KASGKVAL COWS GREEK CHEESE|جبنه قشقوان يوناني بقري|9066",
+"665614|KASHKAVAL GREEK SHEEP - 3 KG|جبنه قشقوان يوناني غنم|7630",
+"19875|CENUINE KASHKAVAL COW S|جنيون جبنه قشقوان هنجاري|2033",
+"164374|AMBROSI PARMEZAN BLOCK|امبروسي جبنه بارمزان|4374",
+"617027|PAYSAN EMMENTAL CHEESE|بيسان جبنه امنتال|1790",
+"610129|MURATBEY CHEESE BALLS KG|جبنه موراتبي توبي كرات|1392",
+"610128|MURATBEY HELIX CHESE KG|جبنه موراتبي هيلكس|1390",
+"523562|LORETO SLICES BLACK OLIVES KG|لوريتو زيتون اسود اسباني مشرح|8296",
+"523561|LORETO WHOLE BLACK OLIVES 3 KG|لوريتو زيتون اسود اسباني حب|8295",
+"495409|GERMAN COLORED CHEDDAR|بلادين جبنه شدر احمر الماني|9360",
+"495427|GERMAN WHITE CHEDDAR|بلادين جبنه شدر ابيض الماني|1043",
+"516078|GOLDENDANE BLUE CHEESE WHEEL|جولدن دان الجبنه الزرقاء (المعفنه)|3054",
+"666155|MAESTRO CREAM CHEESE 1K.G|مايسترو جبنه كريميه|7637",
+"545642|NART RED CHEDDAR|نارت جبنه شدر احمر|1550",
+"495401|OLDENBURGER EDAM BLOCKS|اولدنبيرغر جبنه ايدام لوف|9352",
+"495402|OLDENBURGER GOUDA BLOCKS|اولدنبيرغر جبنه جودا لوف|9353",
+"495420|OLDENBURGER MOZZERELLA BLOCKS|اولدنبيرغر جبنه موزريلا|9351",
+"665826|NART TURKISH MOZARELLA 2.5 K.G1|نارت جبنه موزريلا تركيه|7635",
+"742950|TURKISH MOZARELLA 2.5 K.G1|موزريلا تركيه|8441",
+"495422|Brazelle Moravia Parmesan|برازيل مورافيا جبنه بارمزان|7502",
+"495411|FRINDSHIP FETA|فريند شيب فيتا دنماركي|2624",
+"563299|HAPPY FARM KASHKAWAN 3KG|هابي فارم جبنه قشقوان هنجاري|1983",
+"563300|TURKISH KASHKAWAN|نارت جبنه قشقوان تركيه|1984",
+"495428|Hungarian white cheese|هابي فارم جبنه حلوم هنجاري|5428",
+"495403|OLDENBURGER MILRAM EMMENTAL BLOCKS|اولدنبيرغر جبنه امنتال|6696",
+"3756|SINIORA CHICKEN LIGHT|سنيوره صدر جاج مطبوخ لايت|1016",
+"3754|SINIORA CHICKEN MORT OLIVES|سنيوره مرتديلا دجاج بالزيتون|1015",
+"3752|SINIORA CHICKEN MORT PLAIN|سنيوره مرتديلا دجاج ساده|1211",
+"744751|AL NAMEH OLIVE TURKEY MORTADELLA 25|النعمه مرتديلا حبش بالزيتون|9080",
+"744749|AL NAMEH PEPPER TURKEY MORTADELLA 2|النعمه مرتديلا حبش بالفلفل|9065",
+"744750|AL NAMEH PLEIN TURKEY MORTADELLA 25|النعمه مرتديلا حبش ساده|9076",
+"419364|SINIORA TURKEY BREAST MORTAD VEG|سنيوره مرتديلا صدر حبش بالخضار|1175",
+"3749|SINIORA TURKEY MORT LIGHT|سنيوره مرتديلا تيركي لايت|1010",
+"3748|SINIORA TURKEY MORT PEPPER|سنيوره مرتديلا حبش بالفلفل|1178",
+"3746|SINIORA TURKEY MORT PLAIN|سنيوره مرتديلا حبش ساده|1008",
+"204506|SINIORA TURKEY MORTADDELLA OLIVES|سنيوره مرتديلا حبش بالزيتون|7668",
+"419363|SINIORA TURKEY MORTADELLA WITH VEG|سنيوره مرتديلا حبش بالخضار|1174",
+"694706|SINIORATUYRKY MOR DS PALESTINE 2KG|سنيوره مرتديلا حبش مدخن اكسترا ساده فلسطيني|1375",
+"766443|SINIORA TURKEY MORT PALESTINE PEPER|سنيوره مرتديلا حبش مدخن اكسترا فلفل فلسطيني|7564",
+"766442|SINIORA TURKEY MORT PALESTINE OLIVE|سنيوره مرتديلا حبش مدخن اكسترا زيتون فلسطيني|7565",
+"3762|AL NEMAHA BEEF MORT OLIVES|النعمه مرتديلا بقري بالزيتون|4564",
+"9231|AL NEMAHA BEEF MORT PLAIN|النعمه مرتديلا بقري ساده|9444",
+"3758|AL NEMAHA BEEF MORT W/PEP|النعمه مرتديلا بقري بالفلفل|349",
+"204501|ALDEFTAEEN MORTAD BEEF PEPPER|الضفتين مرتديلا بقري بالفلفل|3270",
+"204500|ALDEFTAEEN MORTAD BEEF PLAIN|الضفتين مرتديلا بقري ساده|3269",
+"204498|ALNEAMA LEBNANI MORTAD BEEF OLIVES|النعمه مرتديلا بقري لبنانيه بالزيتون|7663",
+"204494|ALNEAMA LEBNANI MORTAD BEEF PEPPER|النعمه مرتديلا بقري لبنانيه بالفلفل|7664",
+"3745|SIN BEEF MORT LOW FAT/LIGHT|سنيوره مرتديلا بقري ساده لايت|1007",
+"9220|SINIORA BEEF MORT CHILL|سنيوره مرتديلا بقري ساده بالشطه|9530",
+"3739|SINIORA BEEF MORT OLIVES|سنيوره مرتديلا بقري بالزيتون|1003",
+"3738|SINIORA BEEF MORT PEPPER|سنيوره مرتديلا بقري بالفلفل|1001",
+"3741|SINIORA BEEF MORT PISTACHIO|سنيوره مرتديلا بقري بالفستق|1004",
+"3736|SINIORA BEEF MORT PLAIN|سنيوره مرتديلا بقري ساده|1000",
+"4525|THE FARM KAREESH CHEESE|المزرعة جبنة اريش|371",
+"555652|LB SOFT CREAMY HUNGARIAN CHEESE|المزرعة لبنة هنجاري|2145",
+"850052|LP Shanina cow milk kg|المزرعة شنينة|3609",
+"613579|LP ZAINA SOFT LABNEH|امتياز لبنة طرية|1404",
+"4545|THE FARM LABANEH JARASHIA|المزرعة لبنة جرشية|1162",
+"605021|THE FARM LABNEH BALLS OIL|المزرعة لبنة كرات بالزيت|545",
+"116163|THE FARM LABNEH HARD|المزرعة لبنة جامدة حلل|2051",
+"210224|THE FARM SOFT LABANEH|المزرعة لبنة طرية|2101",
+"850053|LP Double Cream Feta Cheese|المزرعة جبنة فيتا هنجاري|3607",
+"47831|THE FARM KATAYEF CHEESE|المزرعة جبنة قطايف|1245",
+"463958|LP IMTIAZ AKAWI CHEESE|امتياز جبنة عكاوي|1950",
+"463954|LP ZAINA SWEET BOILED CHEESE|امتياز جبنة مغلية بالقزحة|1951",
+"4495|THE FARM AKAWI CHEESE|المزرعة جبنة عكاوي|2001",
+"210216|THE FARM HALOUMI W/HERBS AND MASTIC|المزرعة جبنة حلوم|2093",
+"4492|THE FARM MOBASTARA CHEESE|المزرعة جبنة مبسترة|1425",
+"4505|THE FARM SANABEL CHEESE|المزرعة جبنة سنابل|28",
+"210218|THE FARM SWEET BOILED CHEESE|المزرعة جبنة مغلية بالقزحة|1154",
+"4518|THE FARM SWEET BOLED CHES EX MISTIC|المزرعة جبنة مغلية بالمستكة|2005",
+"850054|LP Kashkaval Cheese|المزرعة جبنة قشقوان هنجاري|3608",
+"318487|THE FARM JAMEED|المزرعة جبنة جميد حجر|3560",
+"782930|LP Red Cheddar Cheese|المزرعة جبنة شيدر احمر|6511",
+"709064|MOZZARELLA CHEESE|المزرعة جبنة موزريلا|2539",
+"555653|THE FARM FETA CHEESE|المزرعة جبنة فيتا محلي|4684",
+"617770|ALSHAMI AKKAWI CHEESE|الشامي جبنة عكاوي|7770",
+"617774|ALSHAMI BOILED CHEESE W MASTIC|الشامي جبنة مغلية بالمستكة|1170",
+"617776|ALSHAMI HALLOUM CHEESE|الشامي جبنة حلوم|7776",
+"617769|ALSHAMI PASTURIZED CHEESE|الشامي جبنة مبسترة|7769",
+"617772|ALSHAMI SANABEL CHEESE|الشامي جبنة سنابل|7772",
+"617773|ALSHAMI SWEET BOILED CHEESE|الشامي جبنة مغلية بالقزحة|7773",
+"617834|ALSHAMI HARD LABNEH 500GR|الشامي جبنة جامدة فاكيوم|7834",
+"617785|ALSHAMI JERASH LABNEH|الشامي لبنة جرشية|1182",
+"617786|ALSHAMI LABNEH BALLS|الشامي كرات بالزيت|1183",
+"617782|ALSHAMI SOFT LABNEH|الشامي لبنة طرية|1177",
+"617777|ALSHAMI SHEEP CHEESE|الشامي جبنة غنم فريدة|7777",
+"708227|AL SHAMI JAMED|الشامي جميد حجر|2518",
+"531845|TOULKAREM CHICKEN MORTADELLA EXTRA|طولكرم مرتديلا جاج فاخر|2618",
+"409153|TOLKAREM TURKEY MORT VEG|طولكرم مرتديلا حبش بالخضار|4125",
+"166639|TOLKAREM TURKEY MORTADLA PEPPER|طولكرم مرتديلا حبش بالفلفل|984",
+"540645|TOULKAREM TURKEY MORT OLIVES|طولكرم مرتديلا حبش بالزيتون|452",
+"540644|TOULKAREM TURKEY MORT PLAIN|طولكرم مرتديلا حبش ساده|451",
+"166643|LP GHADEER BEEF MORTADELLA OLIVE|الغدير مرتديلا بقري بالزيتون (الاقل سعر)|404",
+"166642|LP GHADEER BEEF MORTADELLA PEPPER|الغدير مرتديلا بقري بالفلفل (الاقل سعر)|789",
+"166641|LP GHADEER BEEF MORTADELLA PLAIN|الغدير مرتديلا بقري ساده (الاقل سعر)|790",
+"166637|TOLKAREM BEEF MORTADELLA OLIVE 2.5|طولكرم مرتديلا بقري بالزيتون|89",
+"166636|TOLKAREM BEEF MORTADELLA PEPPER|طولكرم مرتديلا بقري بالفلفل|981",
+"540646|TOULKAREM BEEF MORT PLAIN|طولكرم مرتديلا بقري ساده|456",
+"618545|TOULKAREM LEBANESE MORTADELLA|طولكرم مرتديلا بالخلطه لبنانيه|125",
+"531841|TOULKAREM SALAMI|طولكرم سلامي مدخن|2614",
+"553101|LP KENZ TURKEY BREAST|الكنز صدر حبش مدخن (الاقل سعر)|959",
+"566696|TLKRM TRKY HERBS|طولكرم صدر حبش مدخن بالاعشاب الايطاليه|646",
+"566697|TLKRM TRKY OLIVE|طولكرم صدر حبش مدخن بالزيتون|647",
+"566698|TLKRM TRKY PPR LMN|طولكرم صدر حبش مدخن بالفلفل والليمون|648",
+"566694|TLKRM TRKY W CHILI|طولكرم صدر حبش مدخن بالشطه|643",
+"566699|TLKRM TRKY W VEG|طولكرم صدر حبش مدخن بالخضار|649",
+"669148|TOLKAREM BARBEC TURKEY BREAST 1K.G|طولكرم صدر حبش مشوي|9304",
+"531842|TOULKAREM BEEF PASTRAMI|طولكرم بسطرامي بقري|2615",
+"531843|TOULKAREM CHICKEN ROAST|طولكرم صدر جاج مدخن|2616",
+"531844|TOULKAREM ROAST BEEF|طولكرم روست بيف مدخن|2617",
+"540647|TOULKAREM ROAST TURKEY|طولكرم صدر حبش مدخن اكسترا|457",
+"540648|TOULKAREM TURKEY BREAST W HONEY|طولكرم صدر حبش مدخن بالعسل|460",
+"543686|TOULKAREM TURKEY SHAPE|طولكرم صدر حبش مدخن (شكل جاجه)|511",
+"490568|NABIL BEEF MURTADELLA (BLACK PEPPER)|نبيل مرتديلا بقري بالفلفل الاسود|262",
+"490570|NABIL BEEF MURTADELLA (GREEN OLIVE)|نبيل مرتديلا بقري بالزيتون|268",
+"490571|NABIL BEEF MURTADELLA (VEGETABLES)|نبيل مرتديلا بقري بالخضار|273",
+"490569|NABIL BEEF MURTADELLA PLAIN|نبيل مرتديلا بقري ساده|267",
+"746018|Nabil Smoked Beef Salami Roll 1KG|نبيل سلامي مدخن|9609",
+"3780|NABIL PEPPER PEPPRONI|نبيل بيروني بالفلفل|1037",
+"3744|NABIL DRY BASTURMA|نبيل بسطرما|1034",
+"514972|NABIL RT TURKEY ECONOMY 2.4|نبيل صدر حبش اقتصادي|2035",
+"3737|NABIL SMOKED ROAST BEEF|نبيل روست بيف مدخن|1033",
+"3750|NABIL SMOKED ROAST TURKEY BREAST|نبيل صدر حبش مدخن|1036",
+"3667|JAWHRT TOLKREM MOR TUR VEG|جوهرة طولكرم مرتديلا حبش بالخضار|100",
+"3659|JAWHRT TOLKREM MOR. TURKY PEPPER|جوهرة طولكرم مرتديلا حبش بالفلفل|1044",
+"3656|JAWHRT TOLKREM MOR. TURKY PLAIN|جوهرة طولكرم مرتديلا حبش سادة|1023",
+"3668|JAWHRT TOLKREM TURKY OLIVES|جوهرة طولكرم مرتديلا حبش بالزيتون|1047",
+"162843|AYYAM ZAMAN BEEF MORT|مرتديلا ايام زمان|1654",
+"502766|JAWHRT TOLKREM MOR BEEF OLIVES|جوهرة طولكرم مرتديلا بقري بالزيتون|6480",
+"3662|JAWHRT TOLKREM MOR. BEEF PEPPER|جوهرة طولكرم مرتديلا بقري بالفلفل|600",
+"3664|JAWHRT TOLKREM MOR. BEEF PLAIN|جوهرة طولكرم مرتديلا بقري سادة|1045",
+"3690|JAWHRT TOLKREM SALAMI|جوهرة طولكرم سلامي بقري|1053",
+"544335|ALJAWHARA BEEF BASTERMA|جوهرة طولكرم بسطرما|680",
+"531743|ALARAJ ECONOMY ROAST TURKEY|جوهرة طولكرم روست تيركي شكل دجاج|2569",
+"538864|JAWHARA GRILLED TURKEY|جوهرة طولكرم صدر حبش مشوي|387",
+"538862|JAWHARA ITALIAN ROAST BEEF|جوهرة طولكرم روست بيف|384",
+"538865|JAWHARA TURKEY BREAST EXTRA|جوهرة طولكرم صدر حبش اكسترا|401",
+"3676|JAWHRT TOLKREM ROAST CHICKN|جوهرة طولكرم صدر دجاج|1048",
+"3677|JAWHRT TOLKREM ROAST TURKEY|جوهرة طولكرم صدر حبش الفاخر|1046",
+"3682|JAWHRT TOLKREM TURKY BREAST|جوهرة طولكرم مرتديلا صدر حبش الشامي|1051",
+"3688|JAWHRT TOLKREM TURKY BREAST VEG|جوهرة طولكرم صدر حبش بالخضار|1052",
+"556485|TOULKAREM ALARAJ TURKEY|طولكرم تيركي اسطواني|593",
+"808535|FETTA CHEESE|جوهرة طولكرم جبنة فيتا|9104",
+"808534|ROMI CHEESE|جوهرة طولكرم جبنة رومي|9096",
+"841512|MOZARELLA CHEESE EGYPTIAN|جوهرة طولكرم جبنة موزريلا|1925",
+"857038|FORSANA MOZZARELLA BLOCK CHEESE|جبنة موزريلا فرسانا|8724",
+"857039|BIANCA TERRA KASHKAWAN 3KG|جبنة قشقوان بيانكا وزن 3 كيلو|8742",
+"857037|BIANCA TERRA KASHKAWAN 8KG|جبنة قشقوان بيانكا وزن 8 كيلو|8710",
+"3742|SINIORA BEEF MORT W/VEG|سنيوره مرتديلا بقري بالخضار|3852",
+"499609|UNIUM BEEF OL MORT 2KG|سنيوره مرتديلا بقري بالزيتون|2612",
+"499611|UNIUM BEEF PEP MOR 2KG|سنيوره مرتديلا بقري بالفلفل|2613",
+"499608|UNIUM BEEF PL Mort 2 k|سنيوره مرتديلا بقري ساده|2609",
+"3768|SINIORA BEEF SALAMI MILANO|سنيوره سلامي ميلانو مدخن|8312",
+"3788|SIN PASTRAMI BREAST GRILLED|سنيوره تيركي مشوي بالبسطرامي|1593",
+"553550|SINIORA BASTERMA BEEF|سنيوره بسطرما|960",
+"629969|AL NEMEH ROAST W PAPRIKA|النعمه تيركي مدخن بالبابريكا|69",
+"629968|AL NEMEH SMOKED ROAST|النعمه تيركي مدخن ساده|68",
+"440359|SINI TURKEY BREAST SHAPE PEPER RED|سنيوره صدر حبش مدخن بالشطه|2007",
+"440354|SINI TURKEY BREAST SHAPE PEPPER|سنيوره صدر حبش مدخن بالفلفل الاسود|2006",
+"440361|SINI TURKEY BREAST SMOK FIL SHAPE|سنيوره صدر حبش مشوي|8218",
+"440360|SINI TURKEY BREAST SMOKER BBQ|سنيوره صدر حبش مدخن ومشوي|8217",
+"3775|SINIORA ITALIAN ROAST BEEF|سنيوره روست بيف ايطالي|1091",
+"559737|SINIORA PREMIUM TURKEY BREAST|سنيوره صدر حبش صافي (بريموم)|741",
+"608400|SINIORA PRIMIUM BBQ TURKEY BREAST|سنيوره صدر حبش مشوي صافي (بريموم)|3523",
+"608401|SINIORA PRIMIUM WOOD SMOKED TURKEY|سنيوره صدر حبش مدخن صافي (بريموم)|3524",
+"522490|SINIORA ROAST BEEF SHOULDER|سنيوره كتف عجل مشوي|8314",
+"3778|SINIORA ROAST TURKEY BREAST|سنيوره صدر حبش مدخن (شكل الجاجه)|1021",
+"3777|SINIORA ROAST TURKEY EXTRA|سنيوره صدر حبش مدخن اكسترا (شكل الطابه)|1020",
+"3771|SINIORA SMOKE CHICKEN BREAST|سنيوره صدر جاج مدخن (شكل الجاجه)|1018",
+"3781|SINIORA TURKEY BREAST VEG|سنيوره صدر حبش مدخن بالخضار|1022",
+"522491|SINIORA TURKEY BRST W PAPRIKA|سنيوره صدر حبش مدخن بالبابريكا|8315",
+"732912|DOUBLE BAN CHEDDAR WHITE|دبل بان جبنه شدر ابيض|2247",
+"732911|DOUBL BAN CHEDDAR COLORED|دبل بان جبنه شدر احمر|2246",
+"732913|DOUBL BAN EDAM LOOF|دبل بان جبنه ايدام لوف|2249",
+"732914|DOUBL BAN MAASDAM LOOF|دبل بان جبنه ماسدام لوف|2252",
+"732907|EMMENTHAL BLOCK 3KG*5|دلي ديري جبنه امنتال|2235",
+"732910|IRISH/UK CHEDDAR RED 50% 2.5KG*5|دلي ديري جبنه شدر احمر|2244",
+"732909|IRISH/UK CHEDDAR WHITE 50% 2.5KG*5|دلي ديري جبنه شدر ابيض|2243",
+"732915|RENAS HALLOUMI CYPRUS|ريناس جبنه حلوم|2262",
+"732903|VSOC BLACK LABEL G 1Y WHEEL 12KG|بلاك ليبل جبنه جودا بقري معتق|2217",
+"732904|VSOC WHITE LABEL GOAT CHEESE 4KG|وايت ليبل جبنة جودا ماعز معتق|2222",
+"706569|BEL CLASS MOZZARELLA CHEESE|بيلي كلاس جبنه موزريلا|1897",
+"551656|DANISH FETTA CHEESE|مامن جبنه فيتا دنماركيه|8544",
+"220122|HUNGARIAN FETA CHEESE|دبل بان جبنه فيتا هنجاري|8307",
+"706568|KAY MOZZARELA CHEESE|كاي جبنه موزريلا|1896",
+"597679|MOZZARELLA CHEESE|جبنة موزريلا|8483",
+"304928|SUNBULAH MOZZARELLA BLOCK|السنبله جبنه موزريلا|1243",
+"455726|AGERYFORM ITALIAN HARD CHEESE|اغريفورم جبنه بارمزان ايطالي|9039",
+"455717|AJERYFORM PARMESAN GRANA BADANO|اغريفورم جرانا بدانو جبنه بارمزان|9038",
+"418837|DOUBL BAN KASHKAVAL CUMEN|دبل بان جبنه قشقوان بالكمون|720",
+"418840|DOUBL BAN KASHKAVAL RED CILLI|دبل بان جبنه قشقوان بالفلفل الاحمر|722",
+"418836|DOUBL BAN KASHKAVAL SMOKED|دبل بان جبنه قشقوان مدخن|719",
+"20946|DOUBLE BAN KASHKAVAL CHEESE|دبل بان جبنه قشقوان بقري|1125",
+"373412|DOUBLE BAN KASHKAVAL LIGHT CHEESE|دبل بان جبنه قشقوان لايت|1504",
+"705383|DOUBLE BAN KASHKAVAL SHEEP|دبل بان جبنه قشقوان غنم|1810",
+"589355|REITINATO CHEESE|ريتانتو جبنه بارمزان|8988",
+"373410|RENAS KASHKAVAL|ريناس جبنه قشقوان|3410",
+"455722|DUOUBLEBAN CREAM CHEESE|دبل بان لبنه هنجاريه|9028",
+"694485|CYPRUS HALLOUMI CHEESE|كاي جبنه حلوم قبرصيه|1373",
+"608397|SMILLA CHEDDAR CHEESE RED|سميلا جبنه شدر احمر|3522",
+"608396|SMILLA CHEDDAR CHEESE WHITE|سميلا جبنه شدر ابيض|3521",
+"709952|AMANTI CHEESE 50% BLACK PEPPER 4.5|اماني جبنه جودا بالفلفل الاسود|2579",
+"709954|AMANTI CHEESE 50% CHILI 4.5 KGX1|اماني جبنه جودا بالفلفل الاحمر|2583",
+"709953|AMANTI CHEESE 50% GARLIC 4.5 KGX1|اماني جبنه جودا بالثوم|2581",
+"709949|AMANTI CHEESE 50% GUACAMOLE 4.5 KGX|اماني الجواكامولي جبنة جودا بالافوكادو|2575",
+"709955|AMANTI CHEESE 50% ITALIAN HERBS 4.5|اماني جبنه جودا بالاعشاب الايطالية|2586",
+"709951|AMANTI CHEESE 50% PAPRIKA 4.5 KGX1|اماني جبنه جودا بالبابريكا|2578",
+"732905|AMANTI CHEESE 50% TRI COLORE 4.5KG|اماني التركلوري جبنة جودا بالنكهات|2226",
+"732906|AMANTI CHEESE 50% BLACK LEMON 4.5KG|اماني جبنة جودا بالليمون الاسود|2232",
+"709958|AMANTI LAVENDEL CHEESE 5KG WHEEL X|اماني جبنة جودا باللافندر|2590",
+"709959|AMANTI TRUFFLE CHEESE 5KG WHEEL X 1|اماني جبنة جودا بالفطر|2591",
+"709940|DAILY DAIRY GOAT CHEESE 50% 4.5 KG|دلي ديري جبنة جودا الماعز|2554",
+"709942|DAILY DAIRY GOUDA CUMIN 5KG WHEEL X|دلي ديري جبنه جودا بالكمون|2556",
+"742951|DAILY DAIRY GOUDA WHEEL 4.5 KGX4|دلي ديري جبنه جودا سادة|8442",
+"709941|DAILY DAIRY GOUDA WHEEL 4.5KGX4PC|دلي ديري جبنه جودا ساده|2555",
+"709943|DAILY DAIRY MAASDAM WHEEL 12,5 KGX1|دلي ديري جبنه ماسدام|2558",
+"709945|DAILY DAIRY SMOKED CHEESE BLACK PEP|دلي ديري جبنه مدخنه بالفلفل الاسود|2565",
+"709947|DAILY DAIRY SMOKED CHEESE FINE HERB|دلي ديري جبنه مدخنه بالاعشاب|2571",
+"709948|DAILY DAIRY SMOKED CHEESE GOAT 3KGX|دلي ديري جبنه مدخنه ماعز|2574",
+"709944|DAILY DAIRY SMOKED CHEESE NATURAL 3|دلي ديري جبنه مدخنه ساده|2560",
+"709946|DAILY DAIRY SMOKED CHEESE RED PEPPE|دلي ديري جبنه مدخنه بالفلفل الاحمر|2570",
+"732908|DANISH BLEU WHEEL 3KGX3|سنووايت دانابلو الجبن الازرق (المعفنه)|2236",
+"742452|DANISH BLEU WHEL 3KGX3|سنووايت دانابلو الجبن الازرق (المعفنه)|8319",
+"755732|CLAWSON - WHITE STILTON CRANBERRY|كلاوسن جبنه شدر معتقه بالكرز|8536",
+"755733|CLAWSON -WHITE STILTON MANGO& GING|كلاوسن جبنه شدر معتقه بالمانجا والزنجبيل|8535",
+"755735|CLAWSON- CHARNWOOD SMOKED CHEDDAR|كلاوسن جبنه شدر مدخن|8533",
+"755730|CLAWSON- MILD RED CHEDDAR CHEESE|كلاوسن جبنه شدر مايلد احمر|8538",
+"755731|CLAWSON- WHITE STILTON APRICOT|كلاوسن جبنه شدر معتقه بالمشمش|8537",
+"755734|CLAWSON- WHITE STILTON BLUEBERRY|كلاوسن جبنه شدر معتقه بالتوت|8534",
+"755729|CLAWSON-MILD WHITE CHEDDAR CHEESE|كلاوسن جبنه شدر مايلد ابيض|8539",
+"755984|BENINA MOZZARELLA CHEESE 2KG|بنانا جبنه موزريلا|8415",
+"4483|ST ALBRAY|جبنة سانت البري|4483",
+"4482|ST AGUR|جبنة سانت اغرو|4482",
+"726735|Ruscello Cheese 50% Cumin 4.5kg|جبنة راسكيلو دلي ديري بالكمون|4486",
+"726738|Ruscello Cheese 50% Italian Herbs|جبنة راسكيلو دلي ديري بالاعشاب الايطاليه|4489",
+"726742|Ruscello Cheese 50% Fenugreek 4.5kg|جبنة راسكيلو دلي ديري بالحلبه|4493",
+"726737|Ruscello Cheese 50% Garlic 4.5kg|جبنة راسكيلو دلي ديري بالثوم|4488",
+"726736|Ruscello Cheese 50% Pepper 4.5kg|جبنة راسكيلو دلي ديري بالفلفل|4487",
+"726739|Ruscello Cheese 50% Pesto / Pine|جبنة راسكيلو دلي ديري باكليل الجبل|4490",
+"726741|Ruscello Cheese 50% Stinging Nettle|جبنة راسكيلو دلي ديري بالقراص|4492",
+"726740|Ruscello Cheese 50% Walnut 4.5kg|جبنة راسكيلو دلي ديري بالجوز|4491",
+"726743|Ruscello Pesto Green cheese 5kg|جبنة راسكيلو دلي ديري بالفسق الحلبي|4494",
+"726744|Ruscello Pesto Red cheese 5kg|جبنة راسكيلو دلي ديري بالبندوره الشيري|4495",
+"726745|Ruscello Truffle cheese 5kg wheel|جبنة راسكيلو دلي ديري بالترافيل|4496",
+"590352|GRANAROLO MOZZARELLA|جرانارولو جبنه موزريلا|3622",
+"648604|MOZZARELLA CHEESE|جبنه موزريلا|8495",
+"141557|GOAT CHEESE|ليكسكي جبنة الماعز الفرنسيه|1839",
+"141556|GOAT CHEESE ASH|سوينون بوش سيندري جبنة الماعز الفرنسيه|1838",
+"157111|BONG.BRESSE BLEU COUPE|جبنة بلو بونغ برنس كوب|343",
+"157112|BONG.BRIE COEUR DE LION/KG|بونجرين جبنة بري كور دي ليون|134",
+"157113|BONG.CHAMOIS DOR|بونجرين جبنة شيمص دور|2873",
+"4496|CAMBOZOLA|كمبوزولا جبنه ايطاليه|260",
+"4458|FOL EPI AUF|جبنة فولوبي|1833",
+"546812|FOL EPI FRENCH CHEESE|فولبي جبنه فرنسيه|1856",
+"418389|GORGONZOLA DOLCESESIA|جبنة غرغونزولا|520",
+"418394|GRUYERE SUISSE KING 2.5KG|جبنة غرير سويس|653",
+"429077|RACLETTE MILLEDOME|راكليت مايلدومي|1560",
+"4472|RAMBOL FOUREE NOIX|جبنة رامبول فوري بالنويكس|4472",
+"546808|RAMBOL HERBS|جبنة رامبول بالاعشاب|1857",
+"4476|RAMBOL POIVRE|جبنة رامبول بالفحم الصحي|944",
+"590353|ROCINANTE ROSEMARY CHEESE|جبنة روشانانتي بأكليل الجبل|3623",
+"575064|ILE DE FRANCE BRIE CHEESE|الدي فرانس جبنة البري الفرنسيه|1532",
+"4513|GRANA PADANO BY KG|جبنة البارمزان جرانه بدانو|2024",
+"418353|APPENZEL CLASSIC 6.5KG|جبنة ابينزيل كلاسيك|605",
+"526179|EMMENTAL FRENCH ENTREMONT|انترمونت جبنة الامنتال الفرنسيه|6707",
+"732259|GRANA MOROVIA 1 8 * 4.5 KG|جبنة البارمزان جرانه موروفيا|2037",
+"4439|ROCINANTE MANCHEGO 3 MONTH|روكينانتي جبنه منشيغو ثلاث اشهر|945",
+"267403|CAMEMBERT RUSTIQUE|جبنه كمبرت روست تيكيو|383",
+"4453|CHAUMES AUF|شيمص AUF جبنه|1832",
+"4507|HENRI WILLIG BLACK COW GOUDA OLD 4-|هنري جبنة بلاك كاو|968",
+"4507|COMTE|كومتي جبنه فرنسيه|968",
+"732257|CREME FRAICHE LIGHT* 20CL|كريما فرش لايت|2029",
+"4455|ETORKI|اتوركي جبنه|973",
+"732254|FONTAL * 1.5 KGS|جبنه فونتال 1.5KG|2020",
+"732255|FONTINA * KGS|جبنه فونتال KG|2022",
+"732242|GRANA PADANO WHEEL|جرانا بدانو جبنه بارمزان ويل|1370",
+"732258|MOUSSE DE CANARD 1.5KG|جبنه موس دي ماناد|2030",
+"732256|RICOTTA SALATA * 3.5 KGS|ريكوتا جبنه|2025",
+"267412|PICRINO ROMANO|بوكورينو روماني|930",
+"314616|BONGRAIN CAMEMBERT RUSTIQUE * 1KG|كامبرت ليروستيك|931",
+"772665|BONGRAIN PAPILLON BLACK ROQUEFORT K|جبنة ريكفوت بابليون معتقة طبيعي|6068",
+"772666|DAILY DAIRY - GOUDA 48% FAT 3KG LOAF|دايلي ديري جبنة جودا ويل|6065",
+"782908|TETE DE MOINE * 900 GRS|جبنة تي دي مواه|4937",
+"860201|BLUE DE CHEVRE|جبنة بلو دي شيفر|9698",
+"860202|BRIE LE MAUBERT|جبنة بري لي موبرت|9699",
+"860211|BRIE WITH CRANBERRY|جبنة بري مع الكرامبري|9708",
+"860206|Charcoal Cheddar|جبنة شاركول شيدر|9703",
+"860191|CAMBOZOLA 2.2 KG|جبنة كامبنزولا|9688",
+"860207|COMTE 5KG VACUUM PACK|جبنة كومتي|9704",
+"860205|DAILY DAIRY EDAM BALL 2KG|دايلي ديري جبنة ايدام طابة|9702",
+"732244|DODONI FETA 4KG|جبنة ديدوني فيتا يوناني|6599"
 ].map(function(s){var a=s.split("|");return{c:a[0],e:a[1],a:a[2],p:a[3]}});
-function nz(t){return t.toLowerCase().replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي")}
+function nz(t){return t.toLowerCase().replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/ا(?=\s|$)/g,"ه")}
 D.forEach(function(d){d.k=nz(d.a+" "+d.e+" "+d.c+" "+d.p)});
-var q=document.getElementById("q"),r=document.getElementById("r"),n=document.getElementById("n");
+var B=[
+["singleton|سنجلتون","SG","#8b1e2d","سنجلتون"],
+["salama|سلامه","SL","#e63946","سلامة"],
+["simsim|سمسم","SM","#c28a00","سمسم"],
+["kerrygold|كري جولد","KG","#1b6b3a","كري جولد"],
+["rus?cello|راسكيلو","RS","#0d9488","راسكيلو"],
+["daily d|دلي ديري|دايلي ديري","DD","#1d4ed8","دلي ديري"],
+["hajdu|hagdu|هاجدو","HJ","#b91c1c","هاجدو"],
+["islami|الاسلاميه","IS","#0f766e","الإسلامية"],
+["al-khal|الخالد","KH","#15803d","الخالد"],
+["volys|فوليس","VL","#0369a1","فوليس"],
+["henri|هنري","HW","#ea580c","هنري ويليغ"],
+["frico|فريكو","FR","#dc2626","فريكو"],
+["doubl|duoubl|دبل بان","DB","#2563eb","دبل بان"],
+["amanti|اماني","AM","#9333ea","أماني"],
+["clawson|كلاوسن","CL","#92400e","كلاوسن"],
+["sinior|sini |sin pastrami|sin beef|unium|سنيوره","SN","#b45309","سنيورة"],
+["jawh|جوهره","JW","#0e7490","جوهرة طولكرم"],
+["toulkarem|tolkarem|tlkrm|طولكرم","TK","#be123c","طولكرم"],
+["nabil|نبيل","NB","#4338ca","نبيل"],
+["al ?nam|al ?nem|alneam|النعم","NM","#a21caf","النعمة"],
+["the farm|المزرعه","TF","#16a34a","المزرعة"],
+["imtiaz|zaina|امتياز","IM","#0891b2","امتياز"],
+["alshami|al shami|الشامي","SH","#65a30d","الشامي"],
+["bong|بونجرين","BG","#c2410c","بونجرين"],
+["oldenburg|اولدنبيرغر","OB","#334155","أولدنبيرغر"],
+["nart|نارت","NR","#e11d48","نارت"],
+["hollandia|هولندي","HL","#f97316","هولنديا"],
+["rambol|رامبول","RB","#7c3aed","رامبول"],
+["aldeft|الضفتين","DF","#047857","الضفتين"],
+["ghadeer|الغدير","GH","#0284c7","الغدير"],
+["kenz|الكنز","KZ","#ca8a04","الكنز"],
+["rocinante|روكينانتي|روشانانتي","RC","#9f1239","روسينانتي"],
+["queseria","LQ","#c2410c","لا كيسيريا"],
+["renas|rians|ريناس","RN","#0ea5e9","ريناس"],
+["happy farm|هابي فارم","HF","#22c55e","هابي فارم"],
+["loreto|لوريتو","LT","#166534","لوريتو"]
+].map(function(b){return{r:new RegExp(b[0]),c:b[1],col:b[2],l:b[3]}});
+var E=["🧀","🥩","🫒","🍯"],CH=["الكل","🧀 أجبان وألبان","🥩 لحوم باردة","🫒 زيتون ومخلل","🍯 حلاوة"];
+function em(d){var e=d.e;
+if(/^8454[2-7]\d$/.test(d.c)||/olive/i.test(e)){return /makdoos/i.test(e)?"🍆":/olive/i.test(e)?"🫒":/garlic/i.test(e)?"🧄":/corn/i.test(e)?"🌽":/tomato/i.test(e)?"🍅":/lemon/i.test(e)?"🍋":/pepper|jalapeno|sauce|molasses/i.test(e)?"🌶️":"🥒"}
+if(/halva/i.test(e))return"🍯";
+if(/crab/i.test(e))return"🦀";
+if(/mussels/i.test(e))return"🦪";
+if(/bacon/i.test(e))return"🥓";
+if(/sausage|frankfurter|wiener|pepperoni/i.test(e))return"🌭";
+if(/chick/i.test(e))return"🍗";
+if(/turkey|turky|trky|trkey/i.test(e))return"🦃";
+if(/beef|mort|salam|pastrami|baste?rma|basturma|roast/i.test(e))return"🥩";
+if(/margarine/i.test(e))return"🧈";
+if(/labn|labaneh|creme|mousse|shanina|cream cheese|creamy/i.test(e))return"🥛";
+return"🧀"}
+function ct(d){var e=d.e;if(/^8454[2-7]\d$/.test(d.c)||/olive|makdoos|pickle/i.test(e))return 2;if(/halva/i.test(e))return 3;if(/turkey|turky|trky|trkey|beef|chick|mort|salam|pastrami|baste?rma|basturma|bacon|sausage|pepperoni|roast|crab|mussels/i.test(e))return 1;return 0}
+D.forEach(function(d){d.m=em(d);d.t=ct(d);for(var i=0;i<B.length;i++){if(B[i].r.test(d.k)){d.b=B[i];break}}});
+var q=document.getElementById("q"),r=document.getElementById("r"),n=document.getElementById("n"),ch=document.getElementById("ch"),cur=0;
+CH.forEach(function(t,i){var b=document.createElement("button");b.textContent=t;b.className=i?"":"on";b.onclick=function(){cur=i;[].forEach.call(ch.children,function(x,j){x.className=j==i?"on":""});show()};ch.appendChild(b)});
 function show(){
-var w=nz(q.value).split(/\s+/).filter(Boolean);
-var m=D.filter(function(d){return w.every(function(x){return d.k.indexOf(x)>-1})});
-n.textContent=w.length?("النتائج: "+m.length):("عدد الأصناف: "+D.length);
+var w=nz(q.value).split(/\s+/).filter(Boolean).map(function(x){return x.length>3?x.replace(/^ال/,""):x});
+var m=D.filter(function(d){return(!cur||d.t==cur-1)&&w.every(function(x){return d.k.indexOf(x)>-1})});
+n.textContent=(w.length||cur)?("النتائج: "+m.length):("عدد الأصناف: "+D.length);
 r.innerHTML="";
-m.slice(0,60).forEach(function(d){
-var e=document.createElement("div");e.className="c";
-e.innerHTML="<div><b></b><small></small><div class='k'></div></div><div class='p'><span>PLU</span><strong></strong></div>";
+if(!m.length){r.innerHTML="<p class='no'>ما في نتائج</p>";return}
+m.slice(0,80).forEach(function(d){
+var b=d.b,mk=d.m,e=document.createElement("div");
+e.className="c";e.style.setProperty("--bc",b?b.col:"#64748b");
+e.innerHTML="<i class='wm'></i><span class='b'></span><div class='m'><b></b><small></small><div class='k'></div></div><div class='p'><span>PLU</span><strong></strong></div>";
+e.querySelector(".wm").textContent=mk;
+e.querySelector(".b").textContent=mk;
 e.querySelector("b").textContent=d.a;
 e.querySelector("small").textContent=d.e;
-e.querySelector(".k").textContent="كود الصنف: "+d.c;
+var kk=e.querySelector(".k");kk.textContent=(b?b.l+" · ":"")+"كود الصنف: "+d.c;
 e.querySelector("strong").textContent=d.p;
-e.onclick=function(){try{navigator.clipboard.writeText(d.p);e.querySelector(".k").textContent="تم نسخ "+d.p+" ✓"}catch(x){}};
+e.onclick=function(){try{navigator.clipboard.writeText(d.p);kk.textContent="تم نسخ "+d.p+" ✓"}catch(x){}};
 r.appendChild(e)})}
 q.addEventListener("input",show);show();
 </script>
