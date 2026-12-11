@@ -50,12 +50,20 @@ input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:15px 
 .bk{display:flex;align-items:center;gap:10px;margin:6px 0 12px}
 .bk button{font:inherit;font-size:13px;padding:7px 12px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
 .bk b{font-size:16px}
+.sb{position:relative}
+.sb input{padding-inline-end:58px}
+#mic{position:absolute;inset-inline-end:8px;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;border-radius:50%;background:var(--h1);color:#fff;font-size:20px;display:grid;place-items:center;cursor:pointer;padding:0}
+#mic.on{background:#d92d20;animation:pl 1.1s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(217,45,32,.55)}100%{box-shadow:0 0 0 14px rgba(217,45,32,0)}}
+#vm{color:var(--mu);font-size:13px;margin:8px 2px 0;min-height:0}
+#vm:empty{display:none}
 </style>
 </head>
 <body>
 <header><h1>🔎 كود الصنف</h1><p>ابحث بالاسم أو الكود وبيطلع لك الـ PLU</p></header>
 <main>
-<input id="q" type="search" placeholder="اكتب اسم الصنف أو الكود..." autocomplete="off">
+<div class="sb"><input id="q" type="search" placeholder="اكتب أو اضغط 🎤 وقل اسم الصنف..." autocomplete="off"><button id="mic" type="button" aria-label="بحث صوتي" hidden>🎤</button></div>
+<div id="vm"></div>
 <div class="ch" id="ch"></div>
 <div id="n"></div>
 <div id="r"></div>
@@ -617,6 +625,31 @@ e.onclick=function(){sel=k;show();window.scrollTo(0,0)};
 gr.appendChild(e)});
 r.appendChild(gr)}
 q.addEventListener("input",show);show();
+(function(){
+var mic=document.getElementById("mic"),vm=document.getElementById("vm");
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(!SR)return;
+mic.hidden=false;
+var rec=null,on=false;
+function fixDigits(t){return t.replace(/[\u0660-\u0669]/g,function(c){return c.charCodeAt(0)-1632}).replace(/[\u06F0-\u06F9]/g,function(c){return c.charCodeAt(0)-1776})}
+function stop(){on=false;mic.className="";mic.textContent="🎤"}
+mic.onclick=function(){
+if(on&&rec){rec.stop();return}
+try{rec=new SR()}catch(x){vm.textContent="البحث الصوتي غير مدعوم في هذا المتصفح";return}
+rec.lang="ar-SA";rec.interimResults=true;rec.maxAlternatives=1;rec.continuous=false;
+rec.onstart=function(){on=true;mic.className="on";mic.textContent="⏹";vm.textContent="🎙️ تكلم الآن..."};
+rec.onresult=function(e){
+var t="";for(var i=e.resultIndex;i<e.results.length;i++)t+=e.results[i][0].transcript;
+t=fixDigits(t).replace(/[.،,؟?!]/g," ").replace(/\s+/g," ").trim();
+q.value=t;show();
+if(e.results[e.results.length-1].isFinal)vm.textContent="سمعت: "+t};
+rec.onerror=function(e){
+var m={"not-allowed":"لازم تسمح باستخدام المايكروفون من إعدادات المتصفح","service-not-allowed":"لازم تسمح باستخدام المايكروفون من إعدادات المتصفح","no-speech":"ما سمعت شي، جرب مرة ثانية","audio-capture":"ما لقيت مايكروفون","network":"البحث الصوتي يحتاج اتصال بالإنترنت"};
+vm.textContent=m[e.error]||"تعذر البحث الصوتي";stop()};
+rec.onend=function(){stop();if(/^🎙️/.test(vm.textContent))vm.textContent=""};
+try{rec.start()}catch(x){stop()}};
+})();
+
 </script>
 </body>
 </html>
